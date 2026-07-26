@@ -1,16 +1,175 @@
-# React + Vite
+# 🚀 AERQON
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Engineering Intelligence Into Software**
 
-Currently, two official plugins are available:
+AERQON is a modern enterprise company website built with **React, Vite, and Tailwind CSS**. It showcases a premium software company's products, engineering capabilities, development process, and company vision through a fast, responsive, and elegant user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Demo:** https://aerqon-company-website.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# ✨ Features
 
-## Expanding the ESLint configuration
+- ⚡ Modern Enterprise Landing Page
+- 🌙 Premium Dark UI
+- 📱 Fully Responsive Design
+- 🚀 Built with React + Vite
+- 🎨 Tailwind CSS Styling
+- 📦 Modular Component Architecture
+- 🧭 React Router Navigation
+- 🖥️ Dedicated Pages
+  - Home
+  - Products
+  - Engineering
+  - About
+  - Contact
+- ⚙️ Optimized Production Build
+- ☁️ Deployed on Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+# 🛠 Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| React | Frontend Library |
+| Vite | Build Tool |
+| Tailwind CSS | Styling |
+| React Router | Routing |
+| JavaScript (ES6+) | Logic |
+| Vercel | Deployment |
+| Git & GitHub | Version Control |
+
+---
+
+# 📂 Project Structure
+
+```bash
+src/
+│
+├── components/
+│   ├── layout/
+│   ├── sections/
+│   └── ui/
+│
+├── data/
+│
+├── pages/
+│
+├── routes/
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+# 📸 Screenshots
+
+## Home Page
+
+> Add homepage screenshot here.
+
+---
+
+## Products Page
+
+> Add products page screenshot here.
+
+---
+
+## Engineering Page
+
+> Add engineering page screenshot here.
+
+---
+
+## Contact Page
+
+> Add contact page screenshot here.
+
+---
+
+# ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/vishalgoswami2007/aerqon-company-website.git
+```
+
+Go into the project
+
+```bash
+cd aerqon-company-website
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+Create a production build
+
+```bash
+npm run build
+```
+
+Preview production build
+
+```bash
+npm run preview
+```
+
+---
+
+# 🌐 Live Website
+
+https://aerqon-company-website.vercel.app
+
+---
+
+# 🎯 Future Improvements
+
+- SEO Optimization
+- Open Graph Support
+- Google Analytics
+- Search Console Integration
+- Blog Section
+- Careers Page
+- Contact Form Backend
+- CMS Integration
+
+---
+
+# 👨‍💻 Author
+
+**Vishal Goswami**
+
+GitHub
+
+https://github.com/vishalgoswami2007
+
+LinkedIn
+
+(Add your LinkedIn profile here)
+
+---
+
+# ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
